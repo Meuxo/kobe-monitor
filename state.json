@@ -42,5 +42,59 @@
     ],
     "title": "Kobe 5 Protro 'Hyper Royal' (IO6256-400) Release Date",
     "last_seen": 1791495558.0981762
+  },
+  "IV6307-001": {
+    "status": "ACTIVE",
+    "sizes": [
+      "3.5Y",
+      "4.5Y",
+      "4Y",
+      "5.5Y",
+      "5Y",
+      "6.5Y",
+      "6Y",
+      "7Y"
+    ],
+    "title": "Kobe 6 Protro 'Black and Venom Green' (IO6261-001) Release Date",
+    "last_seen": 1796295232.6039586
+  },
+  "IO6261-001": {
+    "status": "ACTIVE",
+    "sizes": [
+      "10",
+      "10.5",
+      "11",
+      "11.5",
+      "12",
+      "12.5",
+      "13",
+      "13.5",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "3.5",
+      "4",
+      "4.5",
+      "5",
+      "5.5",
+      "6",
+      "6.5",
+      "7",
+      "7.5",
+      "8",
+      "8.5",
+      "9",
+      "9.5"
+    ],
+    "title": "Kobe 6 Protro 'Black and Venom Green' (IO6261-001) Release Date",
+    "last_seen": 1796295232.6039705
+  },
+  "IZ5038-001": {
+    "status": "ACTIVE",
+    "sizes": [],
+    "title": "Kobe 6 Protro 'Black and Venom Green' (IO6261-001) Release Date",
+    "last_seen": 1796295232.6039739
   }
 }
