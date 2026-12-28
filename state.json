@@ -51,18 +51,21 @@
       "4Y",
       "5.5Y",
       "5Y",
+      "6.5Y",
       "6Y",
       "7Y"
     ],
     "title": "Kobe 6 Protro 'Black and Venom Green' (IO6261-001) Release Date",
-    "last_seen": 1798419385.4456499
+    "last_seen": 1798443414.3963723
   },
   "IO6261-001": {
     "status": "INACTIVE",
     "sizes": [
       "10",
+      "10.5",
       "11",
       "11.5",
+      "12",
       "13",
       "14",
       "16",
@@ -73,19 +76,22 @@
       "6.5",
       "7",
       "7.5",
-      "8"
+      "8",
+      "9",
+      "9.5"
     ],
     "title": "kobe-6-protro-tis-the-season-for-taking-everything",
-    "last_seen": 1798419385.4456453
+    "last_seen": 1798443414.3963652
   },
   "IZ5038-001": {
     "status": "INACTIVE",
     "sizes": [
       "12.5C",
+      "12C",
       "3Y"
     ],
     "title": "Kobe 6 Protro 'Black and Venom Green' (IO6261-001) Release Date",
-    "last_seen": 1798419385.4456522
+    "last_seen": 1798443414.3963766
   },
   "FQ7645-001": {
     "status": "ACTIVE",
@@ -96,6 +102,6 @@
       "8"
     ],
     "title": "Vapor Edge Kobe 6 'Black and Venom Green' (FQ7645-001) Release Date",
-    "last_seen": 1798419385.4456549
+    "last_seen": 1798443414.3963804
   }
 }
